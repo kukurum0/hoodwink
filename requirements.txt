@@ -1,0 +1,13 @@
+torch
+torchvision
+pedalboard
+librosa
+soundfile
+numpy
+pandas
+tqdm
+gradio
+datasets
+yt-dlp
+requests
+beautifulsoup4

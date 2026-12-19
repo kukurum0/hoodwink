@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+data/raw/
+data/processed/
+data/processed_tree/
+data/processed_genres/
+data/*.csv
+
+*.html
+cookies.txt
+.DS_Store
+Thumbs.db
