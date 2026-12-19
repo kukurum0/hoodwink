@@ -32,6 +32,8 @@
 
    
   • ```pip install -r requirements.txt```
+
+
 4. Запустить веб-интерфейс (использует готовую модель `models/hoodwink_v1.pth`):
 
    
