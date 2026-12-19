@@ -105,7 +105,7 @@ demo = gr.Interface(
         gr.Label(num_top_classes=len(all_tags), label="Вероятности тегов (Дерево жанров)"),
         gr.Textbox(label="Техническая сводка hoodwink", lines=3)
     ],
-    title="🎧 hoodwink v1 — Аудио-анализатор",
+    title="🎧 hoodwink v0.1 — Аудио-анализатор",
     description="Перетащи любой трек, чтобы проверить, как нейросеть определяет природу звука (live/electro) и жанр.",
     theme=gr.themes.Soft()
 )
