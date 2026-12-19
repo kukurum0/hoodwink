@@ -10,7 +10,7 @@
 
 
 
-   **win:**
+**win:**
 
    
   • ```python -m venv venv```
