@@ -7,15 +7,22 @@
 
 ## Быстрый старт
 1. Создать и активировать виртуальное окружение:
-   win:
+
+
+
+   **win:**
    ```python -m venv venv```
    ```venv\Scripts\activate```
-   mac/linux:
+
+
+   **mac/linux:**
    ```python3 -m venv venv```
-   ```source venv\Scripts\activate```
-2. Установить зависимости:
+   ```source venv\bin\activate```
+
+   
+3. Установить зависимости:
    ```pip install -r requirements.txt```
-3. Запустить веб-интерфейс (использует готовую модель `models/hoodwink_v1.pth`):
+4. Запустить веб-интерфейс (использует готовую модель `models/hoodwink_v1.pth`):
    ```cd scripts```
    ```python app.py```
 
