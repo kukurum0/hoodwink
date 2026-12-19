@@ -11,3 +11,5 @@ datasets
 yt-dlp
 requests
 beautifulsoup4
+lyricsgenius
+shazamio
