@@ -7,17 +7,40 @@
 
 ## Быстрый старт
 1. Создать и активировать виртуальное окружение:
-   win:
-   ```python -m venv venv```
-   ```venv\Scripts\activate```
-   mac/linux:
-   ```python3 -m venv venv```
-   ```source venv\Scripts\activate```
-2. Установить зависимости:
-   ```pip install -r requirements.txt```
-3. Запустить веб-интерфейс (использует готовую модель `models/hoodwink_v1.pth`):
-   ```cd scripts```
-   ```python app.py```
+
+
+
+      **win:**
+
+   
+         python -m venv venv
+
+   
+         venv\Scripts\activate
+
+
+      **mac/linux:**
+
+   
+         python3 -m venv venv
+
+   
+         source venv/bin/activate
+
+   
+3. Установить зависимости:
+
+   
+          pip install -r requirements.txt
+
+
+4. Запустить веб-интерфейс (использует готовую модель `models/hoodwink_v1.pth`):
+
+   
+          cd scripts
+
+   
+          python app.py
 
 
 ## Планы
@@ -26,4 +49,5 @@
 3. Подсказывать как сделать тот или иной эффект, услышав исходник
 4. Смотреть/редактировать .flp файлы (и другие файлы проектов от разных DAW)
 5. Генерировать MIDI, а также понимать сразу темп и тональность
+6. Режим "Эксперт", который подсказывает как сделан трек/момент в треке именно по правилам сольфеджио
 
