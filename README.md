@@ -13,34 +13,34 @@
       **win:**
 
    
-        • ```python -m venv venv```
+         python -m venv venv
 
    
-         •```venv\Scripts\activate```
+         venv\Scripts\activate
 
 
       **mac/linux:**
 
    
-         •```python3 -m venv venv```
+         python3 -m venv venv
 
    
-         •```source venv\bin\activate```
+         source venv\bin\activate
 
    
 3. Установить зависимости:
 
    
-     • ```pip install -r requirements.txt```
+          pip install -r requirements.txt
 
 
 4. Запустить веб-интерфейс (использует готовую модель `models/hoodwink_v1.pth`):
 
    
-     • ```cd scripts```
+          cd scripts
 
    
-      •```python app.py```
+          python app.py
 
 
 ## Планы
