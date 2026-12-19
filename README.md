@@ -11,6 +11,8 @@
 
 
    **win:**
+
+   
    ```python -m venv venv```
 
    
@@ -18,6 +20,8 @@
 
 
    **mac/linux:**
+
+   
    ```python3 -m venv venv```
 
    
@@ -25,8 +29,12 @@
 
    
 3. Установить зависимости:
+
+   
    ```pip install -r requirements.txt```
 4. Запустить веб-интерфейс (использует готовую модель `models/hoodwink_v1.pth`):
+
+   
    ```cd scripts```
 
    
